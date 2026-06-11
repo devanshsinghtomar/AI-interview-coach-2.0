@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="AI-Powered Interview Coach - Prepare with interactive mock sessions, resume ATS scanners, domain quizzes, and interactive performance charts.">
+  <meta name="theme-color" content="#0d0f17">
+  <title>AI Interview Coach & Career Planner</title>
+  
+  <!-- CSS Stylesheets -->
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/components.css">
+  
+  <!-- Client-Side Document Parsing Libraries -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.4.120/pdf.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/mammoth/1.6.0/mammoth.browser.min.js"></script>
+</head>
+<body>
+
+  <div id="app-container">
+    
+    <!-- Sidebar Navigation -->
+    <aside class="sidebar">
+      <div class="logo-container">
+        <div class="logo-icon">🤖</div>
+        <div class="logo-text">InterviewAI</div>
+      </div>
+      
+      <nav>
+        <ul class="sidebar-menu">
+          <li>
+            <a href="#" class="menu-item active" data-target="dashboard-section" id="nav-dashboard">
+              <span class="menu-item-icon">🏠</span>
+              <span>Dashboard</span>
+            </a>
+          </li>
+          <li>
+            <a href="#" class="menu-item" data-target="interview-section" id="nav-interview">
+              <span class="menu-item-icon">💬</span>
+              <span>Mock Interview</span>
+            </a>
+          </li>
+          <li>
+            <a href="#" class="menu-item" data-target="resume-section" id="nav-resume">
+              <span class="menu-item-icon">📄</span>
+              <span>Resume Analyzer</span>
+            </a>
+          </li>
+          <li>
+            <a href="#" class="menu-item" data-target="quiz-section" id="nav-quiz">
+              <span class="menu-item-icon">📝</span>
+              <span>Skill Quiz</span>
+            </a>
+          </li>
+          <li>
+            <a href="#" class="menu-item" data-target="tracker-section" id="nav-tracker">
+              <span class="menu-item-icon">📊</span>
+              <span>Performance</span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="theme-toggle-container">
+          <button id="btn-toggle-theme" class="theme-toggle-btn" title="Toggle color scheme">
+            ☀️ <span>Light Mode</span>
+          </button>
+        </div>
+
+        <div class="user-profile-badge">
+          <div class="profile-avatar">G</div>
+          <div class="profile-info">
+            <span class="profile-name">Guest User</span>
+            <span class="profile-title">Software Developer</span>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Content Panel -->
+    <main class="main-content">
+      
+      <!-- Section: Dashboard -->
+      <section id="dashboard-section" class="content-section active"></section>
+
+      <!-- Section: Mock Interview -->
+      <section id="interview-section" class="content-section"></section>
+
+      <!-- Section: Resume Analyzer -->
+      <section id="resume-section" class="content-section"></section>
+
+      <!-- Section: Skill Quiz -->
+      <section id="quiz-section" class="content-section"></section>
+
+      <!-- Section: Performance Tracker -->
+      <section id="tracker-section" class="content-section"></section>
+
+    </main>
+
+  </div>
+
+  <!-- JavaScript Scripts (Chronological Dependencies First) -->
+  <script src="js/mockData.js"></script>
+  <script src="js/db.js"></script>
+  <script src="js/ai.js"></script>
+  <script src="js/components/dashboard.js"></script>
+  <script src="js/components/interview.js"></script>
+  <script src="js/components/resume.js"></script>
+  <script src="js/components/quiz.js"></script>
+  <script src="js/components/tracker.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
